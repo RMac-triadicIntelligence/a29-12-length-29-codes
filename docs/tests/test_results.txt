@@ -1,0 +1,81 @@
+# Test results, 2026-12-06 15:46 CST (America/Chicago)
+
+## node tests/node_test.js  (node v24.22.1)
+PASS 88: embedded file text is byte-identical to data/ file
+PASS 88: data/ file SHA-256 = b30fd551… (repo at 10a32c3)
+PASS 88: parses 88 words, no errors  88 words
+PASS 88: weight 11 for every word, all inside 29 bits
+PASS 88: all words distinct
+PASS 88: 3,828 pairs checked  3828
+PASS 88: minimum distance 12, no violations
+PASS 88: distance profile matches README  {"12":2203,"14":89,"16":1384,"18":18,"20":134}
+PASS 88: incremental stepping gives the same answer
+PASS 88: independent popcount cross-check on all pairs
+PASS 88: SHA-256 fallback matches node crypto
+PASS 88: every single-bit flip tried (72) is rejected
+PASS 88: a repeated word is rejected
+PASS 88: deleting a word leaves a valid 87
+PASS 88: a word using bit 30 is rejected even at the right weight
+PASS 124: embedded file text is byte-identical to data/ file
+PASS 124: data/ file SHA-256 = d858bb1e… (repo at 10a32c3)
+PASS 124: parses 124 words, no errors  124 words
+PASS 124: weight 12 for every word, all inside 29 bits
+PASS 124: all words distinct
+PASS 124: 7,626 pairs checked  7626
+PASS 124: minimum distance 12, no violations
+PASS 124: distance profile matches README  {"12":3965,"14":65,"16":3117,"18":27,"20":452}
+PASS 124: incremental stepping gives the same answer
+PASS 124: independent popcount cross-check on all pairs
+PASS 124: SHA-256 fallback matches node crypto
+PASS 124: every single-bit flip tried (100) is rejected
+PASS 124: a repeated word is rejected
+PASS 124: deleting a word leaves a valid 123
+PASS 124: a word using bit 30 is rejected even at the right weight
+PASS bad line is reported with its line number
+PASS 88: page SHA-256 of file = b30fd551…  b30fd5512eee7584eebc436dd6ba9a092bef23bb0e56ea93888d96c51abecf96
+PASS 88: page SHA-256 of sorted word list = 4421c91c…  4421c91c99d85d2b27be8992123631993546a0e220cdb6f2155ca6a985436c04
+PASS 124: page SHA-256 of file = d858bb1e…  d858bb1e1f63242313626cf7b5e94d4d5d461666b45ef417869700ca7c579a66
+PASS 124: page SHA-256 of sorted word list = 6d8ad135…  6d8ad1350b918c5342d942cf5edd369bb4f33ce02586f909d2868238abf0b24a
+
+35 passed, 0 failed
+
+## python3 tests/browser_test.py  (Chrome Google Chrome 156.0.8078.47 , headless)
+PASS page is ready (scripts ran without error)
+PASS page has no external resources
+PASS byline present
+PASS Brouwer listing and credit line present
+PASS no priority claim: says "No priority is claimed"
+PASS 88: verify finished
+PASS 88: state says all checks passed
+PASS 88: words card = 88 words
+PASS 88: weight and distinct cards ok
+PASS 88: distance card shows 12
+PASS 88: profile row = 2,203|89|1,384|18|134|0
+PASS 88: progress shows 3,828 of 3,828
+PASS 88: file SHA-256 shows b30fd551… and "matches"
+PASS 88: word-list SHA-256 shows 4421c91c… and "matches"
+PASS 124: verify finished
+PASS 124: state says all checks passed
+PASS 124: words card = 124 words
+PASS 124: weight and distinct cards ok
+PASS 124: distance card shows 12
+PASS 124: profile row = 3,965|65|3,117|27|452|0|0
+PASS 124: progress shows 7,626 of 7,626
+PASS 124: file SHA-256 shows d858bb1e… and "matches"
+PASS 124: word-list SHA-256 shows 6d8ad135… and "matches"
+PASS watch mode shows partial progress mid-run
+PASS "Verify both" finishes both codes
+PASS break box (88): untouched list accepted
+PASS break box (88): one flipped bit is rejected for weight
+PASS reset restores acceptance
+PASS break box: weight-keeping swap reports what it did and a verdict
+PASS break box: repeated word is rejected
+PASS break box: deleting a word gives a valid 87
+PASS break box: junk line rejected with its line number
+PASS break box: pasted two identical words rejected
+PASS break box: a word past 29 places is rejected
+PASS break box (124): untouched list accepted
+PASS break box (124): flipped bit rejected for weight 12
+PASS heatmaps drawn
+
+37 passed, 0 failed
