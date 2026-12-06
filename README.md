@@ -2,8 +2,10 @@
 
 **Rusty Williams McMurray · Soulshine · Tulsa, Oklahoma · December 6, 2026**
 
-This repository holds two binary constant-weight codes. They were
-sent to Professor Andries Brouwer on December 6, 2026, for review.
+This repository holds two binary constant-weight codes. Professor
+Andries Brouwer listed both in [his table](https://aeb.win.tue.nl/codes/Andw.html)
+on December 6, 2026, with the credit line "Mur: Rusty McMurray, email
+2026-12-06, shows A(29,12,11) ≥ 88 and A(29,12,12) ≥ 124."
 No priority is claimed.
 
 A related earlier code, a 441-word list for A(32,12,13), is in
