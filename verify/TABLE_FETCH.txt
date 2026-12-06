@@ -1,0 +1,34 @@
+Brouwer table fetch for this package
+====================================
+
+URL: https://aeb.win.tue.nl/codes/Andw.html
+Fetched: 2026-12-06 11:07:51 AM CST (America/Chicago)
+HTTP status: 200
+Content-Length: 131381
+Last-Modified header: Sun, 06 Dec 2026 10:58:03 GMT
+Last-Modified in America/Chicago: 2026-12-06 4:58:03 AM CST (America/Chicago)
+
+The d=12 table still lists, for n=29:
+
+  A(29,12,11) >= 87 (credit c, circulant), upper bound 197 (L)
+  A(29,12,12) >= 121 (credit Hu, Huang, 2026-11-30), upper bound 298 (L)
+
+Neither lower bound has reached or passed the codes in this package
+(88 and 124). Both 88 and 124 remain below the listed upper bounds.
+
+Raw HTML for the n=29 row of the “Bounds on A(n,12,w)” table
+(columns n, w=7 .. w=14; w=15 and w=16 are empty on this row):
+
+<th>29</th><td>8</td>
+<td>22<sup>s</sup>-26</td>
+<td><a href="cwc/d12/i29.9">42</a><sup>g</sup>-59<sup>Po</sup></td>
+<td><a href="cwc/d12/a29.12.10.70">70</a><sup>E</sup>-126<sup>Po</sup></td>
+<td><a href="cwc/d12/i29.11">87</a><sup>c</sup>-197<sup>L</sup></td>
+<td><a href="cwc/d12/a29.12.12.121">121</a><sup>Hu</sup>-298<sup>L</sup></td>
+<td><a href="cwc/d12/a29.12.13.154">154</a><sup>Mea</sup>-441</td>
+<td><a href="cwc/d12/a29.12.14.174">174</a><sup>E</sup>-492<sup>Po</sup></td>
+</tr>
+
+Compact reading of that row (n, then lower-upper for w=7 to w=14):
+
+  29 | 8 | 22^s-26 | 42^g-59^Po | 70^E-126^Po | 87^c-197^L | 121^Hu-298^L | 154^Mea-441 | 174^E-492^Po |

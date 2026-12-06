@@ -1,0 +1,48 @@
+Verification commands were run from the package root
+/workspace/brouwer-submission-2-2026-12-06
+on 2026-12-06 after the table fetch at 11:07:51 AM CST (America/Chicago).
+Python 3, standard library only. Both checkers exited 0.
+
+$ python3 verify/check.py 29 12 11 codes/n29w11_88_5d6094bccc36.hex
+codes/n29w11_88_5d6094bccc36.hex: 88 words, n=29 d=12 w=11: VALID
+
+$ python3 verify/check.py 29 12 12 codes/n29w12_124_f6c10fb82c6a.hex
+codes/n29w12_124_f6c10fb82c6a.hex: 124 words, n=29 d=12 w=12: VALID
+
+$ python3 verify/check.py 29 12 11 codes/A29_12_11_88_McMurray.txt
+codes/A29_12_11_88_McMurray.txt: 88 words, n=29 d=12 w=11: VALID
+
+$ python3 verify/check.py 29 12 12 codes/A29_12_12_124_McMurray.txt
+codes/A29_12_12_124_McMurray.txt: 124 words, n=29 d=12 w=12: VALID
+
+$ python3 verify/independent_verify.py 29 12 11 codes/A29_12_11_88_McMurray.txt
+file: codes/A29_12_11_88_McMurray.txt
+parameters: n=29 d=12 w=11
+lines=88 distinct=88 pairs=3828
+weights=[11]
+min_distance=12
+distance_distribution:
+  d=12: 2203
+  d=14: 89
+  d=16: 1384
+  d=18: 18
+  d=20: 134
+result: VALID
+
+$ python3 verify/independent_verify.py 29 12 12 codes/A29_12_12_124_McMurray.txt
+file: codes/A29_12_12_124_McMurray.txt
+parameters: n=29 d=12 w=12
+lines=124 distinct=124 pairs=7626
+weights=[12]
+min_distance=12
+distance_distribution:
+  d=12: 3965
+  d=14: 65
+  d=16: 3117
+  d=18: 27
+  d=20: 452
+result: VALID
+
+The original hex files give the same counts and the same distance
+distributions as the $BASE=16 files (same word lists, with and without
+the $BASE=16 header).
